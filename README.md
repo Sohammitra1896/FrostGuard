@@ -1,3 +1,8 @@
+<img width="1440" height="900" alt="Screenshot 2026-12-19 at 10 42 02 PM" src="https://github.com/user-attachments/assets/ee6e4e3e-6cbc-495f-a331-18bcb0762ec0" />
+<img width="1440" height="900" alt="Screenshot 2026-12-19 at 10 40 15 PM" src="https://github.com/user-attachments/assets/08b68564-614d-4fff-a671-77f75236241b" />
+<img width="1440" height="900" alt="Screenshot 2026-12-19 at 10 39 59 PM" src="https://github.com/user-attachments/assets/2000226c-5f3f-4254-8986-c1090c6e8253" />
+<img width="1440" height="900" alt="Screenshot 2026-12-19 at 10 39 41 PM" src="https://github.com/user-attachments/assets/ecac7804-9289-417a-a27d-08f103a5a4c8" />
+<img width="1427" height="655" alt="Screenshot 2026-12-19 at 10 39 13 PM" src="https://github.com/user-attachments/assets/48ba920d-7312-4302-a0c8-7f3c54508be8" />
 # ❄️ FrostGuard – Winter Safety Intelligence Platform
 
 **Protecting Outdoor Workers. Predicting Risks. Building Safer Workplaces.**
